@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="mailto:nguyensonn2k5@gmail.com"><img src="https://img.shields.io/badge/Email-nguyensonn2k5@gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://github.com/s0nwchef"><img src="https://avatars.githubusercontent.com/u/193242822?v=4&size=64&logoColor=white" alt="GitHub"/></a>
+  <a href="https://github.com/s0nwchef"><img src="https://avatars.githubusercontent.com/u/193242822?v=4&logoColor=white" alt="GitHub"/></a>
 </p>
 
 ---
