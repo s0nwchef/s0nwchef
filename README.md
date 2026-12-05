@@ -31,12 +31,13 @@ I enjoy building responsive web/mobile interfaces, integrating RESTful APIs, and
 ## 🚀 Featured projects
 
 ### 🏎️ [3D Lamborghini Car Configurator & Showcase](https://github.com/Nh4nisme/Lamborghini)
-*Frontend Developer · Team of 3 · Oct 2026 – Dec 2026*
-**Stack:** Next.js, Three.js, Tailwind CSS, Ant Design, Java Spring Boot, MariaDB, RESTful API
+*Full-stack Developer · Team of 3 · Oct 2026 – Dec 2026*
+**Stack:** React 19, TypeScript, Vite, Three.js, TanStack Query, Tailwind CSS, Leaflet, Spring Boot, MariaDB
 
-- Built an interactive 3D supercar showcase and real-time color configurator using Next.js and Three.js with OrbitControls and dynamic lighting.
-- Managed configuration state and API car-spec data via React Context / React Hooks, with responsive layouts in Tailwind CSS and Ant Design.
-- Improved rendering and page load performance by optimizing 3D assets (GLTF/GLB) and lazy-loading 3D canvas components.
+- **Frontend (3D Configurator):** Built an interactive 3D car studio using **Three.js** (`GLTFLoader` + `DRACOLoader`, `OrbitControls`) for real-time paint, rim, caliper, interior customization, engine audio, and share-code import/export; improved initial load via `React.lazy` code-splitting and GPU `dispose()`.
+- **Frontend (Showcase & My Space):** Developed vehicle detail, search, **Leaflet** dealership map, and role-based `/my-space` portals (Customer, Dealer, Admin transfer/assign) using **TanStack Query** and `sessionStorage`.
+- **Backend (Appointments & Profiles):** Implemented RESTful APIs for customer booking/cancel/24h reschedule, dealer confirm/reject/customer scoping, profile sync, and `@Transactional` admin dealer transfer with audit history.
+- **Security & Testing:** Enforced JWT user extraction (`@AuthenticationPrincipal Jwt`), showroom-scoped authorization, `@Valid` DTO validation, and wrote JUnit 5 / Mockito / MockMvc test suites.
 
 ### 🧳 [Travelling Mobile App](https://github.com/Nh4nisme/Travelling)
 *Frontend Developer · Team of 3 · Oct 2026 – Dec 2026*
