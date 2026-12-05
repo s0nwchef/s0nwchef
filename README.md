@@ -31,7 +31,7 @@ I enjoy building responsive web/mobile interfaces, integrating RESTful APIs, and
 ## 🚀 Featured projects
 
 ### 🏎️ [3D Lamborghini Car Configurator & Showcase](https://github.com/Nh4nisme/Lamborghini)
-*Frontend Developer · Team of 3 · Oct 2026 – Present*
+*Frontend Developer · Team of 3 · Oct 2026 – Dec 2026*
 **Stack:** Next.js, Three.js, Tailwind CSS, Ant Design, Java Spring Boot, MariaDB, RESTful API
 
 - Built an interactive 3D supercar showcase and real-time color configurator using Next.js and Three.js with OrbitControls and dynamic lighting.
@@ -39,7 +39,7 @@ I enjoy building responsive web/mobile interfaces, integrating RESTful APIs, and
 - Improved rendering and page load performance by optimizing 3D assets (GLTF/GLB) and lazy-loading 3D canvas components.
 
 ### 🧳 [Travelling Mobile App](https://github.com/Nh4nisme/Travelling)
-*Frontend Developer · Team of 3 · Oct 2026 – Present*
+*Frontend Developer · Team of 3 · Oct 2026 – Dec 2026*
 **Stack:** React Native (Expo), TypeScript, Node.js, Express, MongoDB, Socket.IO
 
 - Built a cross-platform homestay booking app with listing search and filters, map view, listing details, favorites, and an end-to-end booking flow.
