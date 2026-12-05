@@ -37,7 +37,7 @@ I enjoy building responsive web/mobile interfaces, integrating RESTful APIs, and
 - **Frontend (3D Configurator):** Built an interactive 3D car studio using **Three.js** (`GLTFLoader` + `DRACOLoader`, `OrbitControls`) for real-time paint, rim, caliper, interior customization, engine audio, and share-code import/export; improved initial load via `React.lazy` code-splitting and GPU `dispose()`.
 - **Frontend (Showcase & My Space):** Developed vehicle detail, search, **Leaflet** dealership map, and role-based `/my-space` portals (Customer, Dealer, Admin transfer/assign) using **TanStack Query** and `sessionStorage`.
 - **Backend (Appointments & Profiles):** Implemented RESTful APIs for customer booking/cancel/24h reschedule, dealer confirm/reject/customer scoping, profile sync, and `@Transactional` admin dealer transfer with audit history.
-- **Backend (Appointments & Profiles):** Implemented RESTful APIs for customer booking/cancel/24h reschedule, dealer confirm/reject/customer scoping, profile sync, and `@Transactional` admin dealer transfer with audit history.
+- **Backend (Catalog & Performance):** Built share-code retrieval, car safe-delete, option CRUD with soft-delete (`AN`)
 - **Security & Testing:** Enforced JWT user extraction (`@AuthenticationPrincipal Jwt`), showroom-scoped authorization, `@Valid` DTO validation, and wrote JUnit 5 / Mockito / MockMvc test suites.
 
 ### 🧳 [Travelling Mobile App](https://github.com/Nh4nisme/Travelling)
